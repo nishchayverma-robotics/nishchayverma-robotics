@@ -1,1 +1,3 @@
-<img alt="Nishchay Verma's profile card" src="dark_mode.svg" width="100%">
+<div align="center">
+  <img src="profile_card.svg" width="100%" alt="Nishchay Verma, robotics student at THWS: C++, MATLAB, OpenCV, Arduino, Autodesk Fusion, RoboDK" />
+</div>
